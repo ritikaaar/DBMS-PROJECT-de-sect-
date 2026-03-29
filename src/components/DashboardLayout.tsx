@@ -1,7 +1,7 @@
 import { useAuth } from "@/lib/auth-context"
 import { useNavigate, Link, Outlet } from "react-router-dom"
 import { useEffect } from "react"
-import { Leaf, LogOut, Home } from "lucide-react"
+import { Car, LogOut, Home } from "lucide-react"
 import { Button } from "@/components/ui/button"
 
 export default function DashboardLayout() {
@@ -43,7 +43,7 @@ export default function DashboardLayout() {
         <div className="container mx-auto px-4 py-3">
           <div className="flex items-center justify-between">
             <Link to="/" className="flex items-center gap-2">
-              <Leaf className="h-7 w-7" />
+              <Car className="h-7 w-7" />
               <div>
                 <h1 className="text-lg font-bold">DE-SECT</h1>
                 <p className="text-xs text-primary-foreground/80">Delhi Transport Department</p>
